@@ -526,22 +526,6 @@ export default function HiringHall() {
             <span className="gradient-cool">pros and companies</span>
           </h2>
           <Shot src={assets.heroImage3} alt="Three app screens: a map of nearby jobs, a feed of pros, and job details" />
-          <div className="flex flex-col gap-4">
-            <Flow label="FOR PROS" steps={[
-              { title: "Sign up" },
-              { title: "Build credentials & portfolio" },
-              { title: "Set availability" },
-              { title: "Get matched or browse the feed" },
-              { title: "Work, get rated, get endorsed" },
-            ]} />
-            <Flow label="FOR COMPANIES" steps={[
-              { title: "Sign up" },
-              { title: "Request a pro on demand" },
-              { title: "Review verified matches" },
-              { title: "Hire and chat" },
-              { title: "Rate and endorse" },
-            ]} />
-          </div>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
             {features.map((f) => (
               <div key={f.title} className="bg-white border border-[#d4d4d4] rounded-[16px] px-5 py-4 flex flex-col gap-1" style={cardShadow}>
