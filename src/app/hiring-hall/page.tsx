@@ -192,7 +192,7 @@ const roleRows = [
   { stage: "Product & team", owned: "Founder: led a cross-functional team of 10 across Product, Engineering, QA and Sales",
     how: "16 weeks: 6 of discovery and research, 6 of design and testing" },
   { stage: "Design", owned: "End-to-end product design from concept to launch, as sole designer and researcher",
-    how: "Mobile-first, shipped on iOS" },
+    how: "Mobile-first, shipped on Android" },
   { stage: "Design system", owned: "The UX, UI and design system behind every flow",
     how: "One visual and interaction language across the platform" },
 ];
@@ -508,7 +508,7 @@ export default function HiringHall() {
             </DecisionRow>
             <DecisionRow n="03" label="MOBILE-FIRST" title="Designed for the job site." image="/images/hh-dd-mobile.jpg"
               alt="Job details screen with the project photo, pay, distance, hiring manager and job description">
-              80% of job searches happen on a phone, so we shipped iOS first and cut desktop. Right for pros, though
+              80% of job searches happen on a phone, so we shipped Android first and cut desktop. Right for pros, though
               enterprise accounts managing many hires later needed desktop workflows.
             </DecisionRow>
             <DecisionRow n="04" label="BRAND" title="Built for the trades." reverse image="/images/hh-dd-brand.jpg"
