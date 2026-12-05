@@ -311,12 +311,6 @@ export default function HiringHall() {
             Construction jobs still moved through word of mouth and union halls. Qualified pros were locked out, projects
             waited weeks for workers, and no purpose-built platform existed for on-demand construction hiring.
           </p>
-          <Flow label="HIRING TODAY" steps={[
-            { title: "A project needs a worker", note: "Hiring is the #1 challenge contractors cite" },
-            { title: "Word of mouth & union halls", note: "Calls, favors and referrals" },
-            { title: "Who you know wins", note: "Qualified pros locked out" },
-            { title: "1–2 weeks to hire", note: "Project delays and budget overruns", highlight: true },
-          ]} />
           <div className="flex flex-wrap gap-4 pt-4">
             <div className="bg-white border border-[#d4d4d4] rounded-[20px] flex-1 min-w-[240px] max-w-[284px] h-[260px] flex flex-col items-center justify-center gap-2 p-6 text-center"
               style={cardShadow}>
